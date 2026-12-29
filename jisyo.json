@@ -1,0 +1,15 @@
+{
+  "name": "多言語辞書",
+  "short_name": "多言語辞書",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#00bfff",
+  "icons": [
+    {
+      "src": "./tagengo.PNG",
+      "sizes": "800x800",
+      "type": "image/png"
+    }
+  ]
+}
