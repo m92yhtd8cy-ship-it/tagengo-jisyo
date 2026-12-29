@@ -89,6 +89,15 @@ const indonesiaWords = {
   "hotel(インドネシア語),hotel(インドネシア語)(言語)":"インドネシア語で「ホテル」という意味。",
   "pasar(インドネシア語),pasar(インドネシア語)(言語)":"インドネシア語で「市場（マーケット）」という意味。",
 
+// インドネシア語で他の言語の呼び方
+  "bahasa Jepang(インドネシア語),bahasa Jepang(インドネシア語)(言語)":"インドネシア語で日本語という意味。",
+  "bahasa Indonesia(インドネシア語),bahasa Indonesia(インドネシア語)(言語)":"インドネシア語でインドネシア語という意味。",
+  "bahasa Inggris(インドネシア語),bahasa Inggris(インドネシア語)(言語)":"インドネシア語で英語という意味。",
+  "bahasa Mandarin(インドネシア語),bahasa Cina(インドネシア語),bahasa Mandarin(インドネシア語)(言語)":"インドネシア語で中国語という意味。",
+  "bahasa Korea(インドネシア語),bahasa Korea(インドネシア語)(言語)":"インドネシア語で韓国語という意味。",
+  "bahasa Melayu(インドネシア語),bahasa Melayu(インドネシア語)(言語)":"インドネシア語でマレー語という意味。",
+
+
 
 //数字
 //インドネシア数字
