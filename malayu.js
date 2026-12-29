@@ -30,6 +30,14 @@ const malayuWords = {
   "iya(マレー語),iya(ムラユ語),iya(マレー語)(言語)":"マレー語で「本当に？」「そうなのか？」と確認・念押しする時に使う言葉。",
   "tidak(マレー語),tidak(ムラユ語),tidak(マレー語)(言語)":"マレー語で「いいえ」「〜ではない」という意味。",
   "tolong(マレー語),tolong(ムラユ語),tolong(マレー語)(言語)":"マレー語で「助けて」「〜してください（お願い）」という意味。",
+//言語呼び方
+  "bahasa Jepun(マレー語),bahasa Jepun(ムラユ語),bahasa Jepun(マレー語)(言語)":"マレー語で日本語という意味。",
+  "bahasa Melayu(マレー語),bahasa Melayu(ムラユ語),bahasa Melayu(マレー語)(言語)":"マレー語でマレー語という意味。",
+  "bahasa Indonesia(マレー語),bahasa Indonesia(ムラユ語),bahasa Indonesia(マレー語)(言語)":"マレー語でインドネシア語という意味。",
+  "bahasa Inggeris(マレー語),bahasa Inggeris(ムラユ語),bahasa Inggeris(マレー語)(言語)":"マレー語で英語という意味。",
+  "bahasa Cina(マレー語),bahasa Mandarin(マレー語),bahasa Cina(ムラユ語),bahasa Cina(マレー語)(言語)":"マレー語で中国語という意味（日常会話ではbahasa Cinaがよく使われる）。",
+  "bahasa Korea(マレー語),bahasa Korea(ムラユ語),bahasa Korea(マレー語)(言語)":"マレー語で韓国語という意味。",
+
 
 //挨拶など
   "selamat(マレー語),selamat(ムラユ語),selamat(マレー語)(言語)":"マレー語で「おめでとう」「無事で」という意味。挨拶の言葉の最初につける。",

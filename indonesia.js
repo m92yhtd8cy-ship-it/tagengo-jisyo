@@ -96,12 +96,6 @@ const indonesiaWords = {
   "bahasa Mandarin(インドネシア語),bahasa Cina(インドネシア語),bahasa Mandarin(インドネシア語)(言語)":"インドネシア語で中国語という意味。",
   "bahasa Korea(インドネシア語),bahasa Korea(インドネシア語)(言語)":"インドネシア語で韓国語という意味。",
   "bahasa Melayu(インドネシア語),bahasa Melayu(インドネシア語)(言語)":"インドネシア語でマレー語という意味。",
-  "bahasa Jepun(マレー語),bahasa Jepun(ムラユ語),bahasa Jepun(マレー語)(言語)":"マレー語で日本語という意味。",
-  "bahasa Melayu(マレー語),bahasa Melayu(ムラユ語),bahasa Melayu(マレー語)(言語)":"マレー語でマレー語という意味。",
-  "bahasa Indonesia(マレー語),bahasa Indonesia(ムラユ語),bahasa Indonesia(マレー語)(言語)":"マレー語でインドネシア語という意味。",
-  "bahasa Inggeris(マレー語),bahasa Inggeris(ムラユ語),bahasa Inggeris(マレー語)(言語)":"マレー語で英語という意味。",
-  "bahasa Cina(マレー語),bahasa Mandarin(マレー語),bahasa Cina(ムラユ語),bahasa Cina(マレー語)(言語)":"マレー語で中国語という意味（日常会話ではbahasa Cinaがよく使われる）。",
-  "bahasa Korea(マレー語),bahasa Korea(ムラユ語),bahasa Korea(マレー語)(言語)":"マレー語で韓国語という意味。",
 
 
 //数字
